@@ -1,59 +1,82 @@
-# 🌐 Animated Portfolio Website
+🌐 Saket’s Developer Portfolio
 
-A sleek, responsive, and fully customizable **animated portfolio website** built using **React.js** and **Tailwind CSS**. This project gained **27K+ views** on [YouTube]([https://youtube.com/your-video-link](https://youtu.be/ypSc8HEurGQ?si=yI3GJCye3sAKoemW)) – loved by developers and students for its modern design and clean code.
+A modern, responsive developer portfolio website built with React.js and Tailwind CSS to present my skills, projects, and experience in a clean and professional way.
+The focus of this project is performance, maintainability, and an engaging user experience.
 
-## 🚀 Live Demo
+🚀 Live Preview
 
-🔗 [View Portfolio Live](https://tarunkaushik.vercel.app/)
+🔗 Portfolio Website:(vercel/link)
 
-## 🛠️ Tech Stack
+🧰 Technology Used
 
-- ⚛️ React.js
-- 🎨 Tailwind CSS
-- 💾 Vercel(for deployment)
+React.js – component-based UI development
 
-## 📁 Features
+Tailwind CSS – utility-first styling
 
-- Responsive design for all screen sizes 📱💻
-- Smooth scroll and animation effects ✨
-- Clean and modular React components 🧩
-- Easy to customize with Tailwind utility classes 🎯
-- Professional sections: About, Skills, Projects, Contact, etc. 👨‍💻
+Vite – fast development and optimized builds
 
+Vercel / Netlify – deployment
 
-## 🧑‍💻 How to Use
+✨ Key Highlights
 
-### 1. Clone the Repo
+Responsive layout optimized for mobile, tablet, and desktop
 
-```bash
-git clone [https://github.com/codingmastr/Tarun-s-Portfolio.git]
-cd your-repo-name
-````
+Smooth UI transitions and subtle animations
 
-### 2. Install Dependencies
+Modular and reusable React components
 
-```bash
+Easy theming and customization with Tailwind
+
+Structured sections for:
+
+About
+
+Skills
+
+Projects
+
+Experience
+
+Education
+
+Contact
+
+🧑‍💻 Running the Project Locally
+Clone the Repository
+git clone https://github.com/masterAtGithub143AtN/portfolio_saket.git
+cd portfolio_saket
+
+Install Dependencies
 npm install
-```
 
-### 3. Run the App
+Start Development Server
+npm run dev
 
-```bash
-npm start
-```
 
-### 4. Build for Production
+The application will be available at:
 
-```bash
+http://localhost:5173
+
+📦 Production Build
 npm run build
-```
 
-## 📹 YouTube Tutorial
 
-Watch the full build on YouTube:
-📺 [React Portfolio Website - 27K+ Views](https://youtu.be/ypSc8HEurGQ?si=winjJhc9qzNrCqLD)
+Creates an optimized build ready for deployment.
 
-## 🌟 Credits
+🛠️ Customization Guide
 
-This project was created with ❤️ by [Tarun Kaushik](https://tarunkaushik.vercel.app/).
-If you like it, feel free to ⭐ this repository and share!
+Personal details and content can be updated inside the src/components directory
+
+Images and icons are stored in src/assets
+
+Colors, spacing, and fonts can be modified directly using Tailwind utility classes
+
+New sections can be added easily by creating reusable components
+
+📌 Purpose of This Project
+
+This portfolio serves as a personal branding website and a central place to showcase my technical work, learning journey, and professional growth as a software developer.
+
+⭐ Feedback
+
+If you find this project helpful or inspiring, feel free to explore the code and share feedback.
